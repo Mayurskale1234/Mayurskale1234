@@ -51,7 +51,6 @@ I'm an AI Engineer who works on the part of AI most demos skip: making a model d
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**AI Plant Doctor**](https://innovation-project-rho.vercel.app) · [code](https://github.com/Mayurskale1234/innovation_project) | Upload a photo of a plant and get an instant diagnosis | Next.js, OpenAI vision |
 | [**IdeaGen**](https://idea-gen.vercel.app) · [code](https://github.com/Mayurskale1234/IdeaGen) | AI content generator with sign-in and a saved-content dashboard | Next.js, Gemini, Clerk, Drizzle |
 | [**Real-time feedback loop**](https://github.com/Mayurskale1234/Real-Time-FeedbackLoop_Model) | Text model that refines its answers from a live stream of feedback | Python, RoBERTa, Transformers |
 | [**Talktify**](https://github.com/Mayurskale1234/LLMs_Chat_Model) | Chat app that lets you switch between Hugging Face text models | Django, Transformers |
