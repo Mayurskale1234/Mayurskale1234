@@ -59,7 +59,7 @@ I'm an AI Engineer who works on the part of AI most demos skip: making a model d
   <a href="https://github.com/Mayurskale1234/LLMs_Chat_Model"><img src="./assets/project-talktify.svg" width="49%" alt="Talktify" /></a>
 </p>
 
-<sub>Source: <a href="https://github.com/Mayurskale1234/innovation_project">AI Plant Doctor</a> · <a href="https://github.com/Mayurskale1234/IdeaGen">IdeaGen</a> · older experiments: <a href="https://github.com/Mayurskale1234/face-and-eye-detection">face and eye detection</a> (OpenCV)</sub>
+<sub>Source: <a href="https://github.com/Mayurskale1234/IdeaGen">IdeaGen</a> · older experiments: <a href="https://github.com/Mayurskale1234/face-and-eye-detection">face and eye detection</a> (OpenCV)</sub>
 
 ## Toolkit
 
