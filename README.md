@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mayur-kale-b4a06a224/"><img src="https://img.shields.io/badge/LinkedIn-Mayur%20Kale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mayurplaysalot@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mayurkale.work@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -19,7 +19,7 @@
 - 🤖 I work across the full stack of AI apps: LLM pipelines, agentic copilots, RAG over documents and multimodal generation
 - 🎓 Background in Data Science and Artificial Intelligence, with a strong foundation in Machine Learning
 - 📍 Hyderabad, India
-- 📫 Reach me at **mayurplaysalot@gmail.com**
+- 📫 Reach me at **mayurkale.work@gmail.com**
 
 ### 🚀 What I build
 
