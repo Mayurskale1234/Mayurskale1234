@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="254" viewBox="0 0 600 254"><style>.fc{fill:#FFFFFF}.sc{stroke:#FFFFFF}.fb{fill:#D0D7DE}.sb{stroke:#D0D7DE}.ft{fill:#1F2328}.st{stroke:#1F2328}.fm{fill:#59636E}.sm{stroke:#59636E}.fh{fill:#F6F8FA}.sh{stroke:#F6F8FA}.fl{fill:#C5CDD5}.sl{stroke:#C5CDD5}@media (prefers-color-scheme: dark){.fc{fill:#0D1117}.sc{stroke:#0D1117}.fb{fill:#30363D}.sb{stroke:#30363D}.ft{fill:#E6EDF3}.st{stroke:#E6EDF3}.fm{fill:#8B949E}.sm{stroke:#8B949E}.fh{fill:#161B22}.sh{stroke:#161B22}.fl{fill:#3D444D}.sl{stroke:#3D444D}}</style>
+  <rect class="fc sb" x="1" y="1" width="598" height="252" rx="14" stroke-width="2"/>
+  <rect x="36" y="30" width="99" height="26" rx="13" fill="none" stroke="#F0533B" stroke-width="1.5"/>
+  <text x="86" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F0533B">LIVE DEMO</text>
+  <g transform="translate(524 22)"><path class="sm" d="M10 34 L34 10 M16 10 H34 V28" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="ft" x="36" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">IdeaGen</text>
+  <text class="fm" x="36" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Pick a template, generate content, and keep it in your own</text>
+  <text class="fm" x="36" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">dashboard.</text>
+  <rect class="fh sb" x="36" y="194" width="81" height="30" rx="15"/>
+  <text class="ft" x="77" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Next.js</text>
+  <rect class="fh sb" x="125.39999999999999" y="194" width="73" height="30" rx="15"/>
+  <text class="ft" x="162" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Gemini</text>
+  <rect class="fh sb" x="206.59999999999997" y="194" width="65" height="30" rx="15"/>
+  <text class="ft" x="239" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Clerk</text>
+  <rect class="fh sb" x="279.59999999999997" y="194" width="81" height="30" rx="15"/>
+  <text class="ft" x="320" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Drizzle</text>
+
+</svg>
